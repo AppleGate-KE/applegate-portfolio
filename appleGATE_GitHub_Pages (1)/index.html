@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Emmanuel’s Digital Research and Engineering Hub – Portfolio, with a primary focus on computer vision and interests in autonomous systems and robotics.">
+<meta name="theme-color" content="#09141b">
+<title>Emmanuel — Digital Research and Engineering Hub – Portfolio</title>
+<link rel="icon" href="assets/brand.webp"><link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('ag-theme')||'dark'}catch(e){}</script>
+<script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap nav">
+<a class="brand header-brand" href="#home" aria-label="appleGATE — Home"><img class="header-logo" src="assets/brand.webp" alt="appleGATE"></a>
+<button id="menu" class="menu icon-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="nav-end"><button id="theme" class="icon-btn" aria-label="Switch to light theme" title="Switch theme">☀</button><a class="btn small primary cv-link" hidden>CV ↗</a></div>
+</div></header>
+<main id="main">
+<section class="hero" id="home"><div class="hero-image" aria-hidden="true"><img class="hero-photo" src="assets/hero.webp" alt="" fetchpriority="high"></div><div class="wrap hero-inner">
+<div class="hero-content"><p class="eyebrow"><span class="signal"></span> COMPUTER VISION · AUTONOMOUS SYSTEMS · ROBOTICS</p><h1><span>Digital Research</span><span>and Engineering</span><em>Hub – Portfolio</em></h1><p class="intro" id="intro"></p><div class="actions"><a class="btn primary" href="#projects">Explore my projects <span>↗</span></a><a class="btn secondary" href="#research">Research interests <span>→</span></a></div></div>
+<div class="hero-note"><span class="signal"></span> Computer vision <small>Illustrative object-detection concept</small></div>
+</div></section>
+<div class="wrap focus-strip"><div class="primary-focus"><span class="focus-num">CV</span><div><strong>Computer Vision</strong><small>Current focus · Image perception</small></div></div><div><span class="focus-num">AS</span><div><strong>Autonomous Systems</strong><small>Navigation & decision-making</small></div></div><div><span class="focus-num">RB</span><div><strong>Robotics</strong><small>Intelligent physical systems</small></div></div></div>
+<section class="wrap section" id="projects"><div class="section-head"><div><p class="eyebrow">ENGINEERING IN PRACTICE</p><h2>Selected projects.</h2><p>Explore experiments, implementations and technical case studies.</p></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search projects…" aria-label="Search projects"></label></div>
+<div class="filters" id="filters" aria-label="Filter projects"></div><p id="sample-info" class="sample-info" hidden>Sample case studies — replace these examples with your own research before launch.</p><div class="projects" id="project-list"></div><p id="project-empty" class="empty" hidden>No projects match your search.</p></section>
+<section class="section research-section" id="research"><div class="wrap"><div class="section-head"><div><p class="eyebrow">AREAS OF INTEREST</p><h2>Research.</h2><p id="research-intro">Investigating how intelligent machines understand and interact with the physical world.</p></div></div><div class="focus-cards" id="research-list"></div></div></section>
+<section class="wrap section split-section" id="publications"><div class="section-head"><div><p class="eyebrow">KNOWLEDGE & DISCOVERY</p><h2>Publications.</h2><p>Papers, reports and conference contributions.</p></div></div><div id="publication-list" class="entry-list"></div></section>
+<section class="wrap section split-section" id="notes"><div class="section-head"><div><p class="eyebrow">EXPERIMENTS & INSIGHT</p><h2>Research notes.</h2><p>Technical articles and lessons from engineering investigations.</p></div></div><div id="note-list" class="entry-list"></div></section>
+<section class="about section" id="about"><div class="wrap about-grid"><div class="portrait" id="portrait" hidden></div><div><p class="eyebrow">ABOUT ME</p><h2 id="person"></h2><p class="about-role" id="role"></p><p id="bio"></p><div id="skills" class="tags"></div><a class="btn secondary cv-link" hidden>Download CV ↗</a></div></div></section>
+<section class="wrap section contact" id="contact"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let’s build something<br>meaningful.</h2><p id="contact-text">Open to research discussions, technical collaborations and engineering opportunities.</p></div><div id="contact-links" class="contact-links"></div></section>
+</main><footer><div class="wrap footer"><a class="footer-brand" href="#home"><span>Digital Research and Engineering Hub – Portfolio</span><span class="brand-lockup"><img src="assets/brand.webp" alt="appleGATE"></span></a><span id="copyright"></span><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="detail"><div class="dialog-top"><button class="icon-btn" id="close-detail" aria-label="Close project details">✕</button></div><article id="detail-body"></article></dialog>
+</body></html>
