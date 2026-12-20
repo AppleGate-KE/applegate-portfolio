@@ -40,3 +40,14 @@
 .hero-inner{z-index:1}
 @media(max-width:950px){.nav .header-brand{width:147px;height:60px}}
 @media(max-width:760px){.nav .header-brand{width:121px;height:55px}.hero-photo{object-position:65% center}.hero-image::after{background:linear-gradient(90deg,#08151ce9,#08151c8c)}}
+
+
+/* v1.3 — embedded research figures, scoped to the case study; no home layout change. */
+#detail-body .research-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin:14px 0 22px}
+#detail-body .research-figure{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+#detail-body .figure-open{display:block;cursor:zoom-in;background:#f8faf9}
+#detail-body img.research-figure-image{display:block;width:100%;height:auto;max-height:none;object-fit:contain;margin:0;border-radius:0;background:#f8faf9}
+#detail-body .research-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:11px 14px;color:var(--muted);font-size:13px}
+#detail-body .figure-caption-text{flex:1;min-width:0;overflow-wrap:anywhere}
+#detail-body .figure-original{color:var(--accent);font-weight:650;white-space:nowrap}
+@media(max-width:600px){#detail-body .research-caption{padding:10px}.figure-original{font-size:12px}}

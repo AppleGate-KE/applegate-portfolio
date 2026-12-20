@@ -17,6 +17,73 @@ window.APPLEGATE_PORTFOLIO = {
   },
   "items": [
     {
+      "title": "Satellite Land Cover Segmentation Using U-Net and ResNet34",
+      "category": "Computer Vision",
+      "summary": "Development and evaluation of a U-Net semantic segmentation model with a pretrained ResNet34 encoder for automatic land cover mapping using DeepGlobe 2018 satellite imagery.",
+      "technologies": "Python, PyTorch, U-Net, ResNet34, Semantic Segmentation, Remote Sensing",
+      "status": "Completed",
+      "year": "",
+      "problem": "To classify satellite imagery at pixel level into six land cover categories: urban, agriculture, rangeland, forest, water and barren land, while investigating the effects of class imbalance on segmentation performance.",
+      "method": "A U-Net architecture with an ImageNet-pretrained ResNet34 encoder was trained on the DeepGlobe 2018 dataset using weighted cross-entropy and Dice loss, data augmentation, AdamW optimization, exponential moving average weights and test-time augmentation. The dataset was divided into 560 training, 121 validation and 122 test tiles.",
+      "results": "The model achieved a mean IoU of 0.677 (95% bootstrap interval: 0.632\u20130.713), pixel accuracy of 86.4%, and Cohen\u2019s kappa of 0.780 on the project's test split. Agriculture achieved the strongest segmentation performance, while rangeland remained challenging. Compared with a simpler baseline on validation data, the additional model components demonstrated no statistically measurable improvement.",
+      "next": "Use Spatial CNN architecture for this work in the second attempt.",
+      "body": "",
+      "repo": "",
+      "demo": "",
+      "url": "",
+      "cover": "media/e38e698fe8d043748a4dd1c4a94339b7.png",
+      "id": "1506377a-d652-4512-af46-8430b44d64e5",
+      "type": "project",
+      "published": true,
+      "sample": false,
+      "featured": false,
+      "attachments": [
+        {
+          "name": "DeepGlobe_Segmentation_Results.png",
+          "path": "media/f87a98e7fa47428798a3fae1b8e24836.png"
+        },
+        {
+          "name": "06_per_tile_distribution.png",
+          "path": "media/84964d68d16047ec829e7dc488cb8d06.png"
+        },
+        {
+          "name": "05_reliability.png",
+          "path": "media/d7491307c16749fe9f37fbb76d6352b0.png"
+        },
+        {
+          "name": "04_per_class_iou.png",
+          "path": "media/65aaa9641e0f4282ab00206849b2774e.png"
+        },
+        {
+          "name": "03_confusion_matrices.png",
+          "path": "media/755284c8d7a74f25880a43f036119c66.png"
+        }
+      ]
+    },
+    {
+      "title": "Should We Restore, Retrain or Do Neither? CNN-Based Classification of Degraded Steel Surface Defect Images",
+      "category": "Computer Vision",
+      "summary": "Unpublished research manuscript investigating image restoration, CNN robustness and model retraining for degraded steel surface defect images in industrial inspection applications.",
+      "technologies": "",
+      "status": "In Progress",
+      "year": "",
+      "problem": "",
+      "method": "",
+      "results": "",
+      "next": "",
+      "body": "Authors: Emmanuel Otieno and Muhammed Ali Pala.\n\nAffiliation: Electrical and Electronics Engineering, Sakarya University of Applied Sciences, T\u00fcrkiye.\n\nThis study investigates whether image restoration or model retraining is more effective for CNN-based steel surface defect classification under degraded imaging conditions. Using ResNet18 and the NEU-CLS dataset, it evaluates restoration fidelity and downstream classification performance across eight degradation conditions.\n\nPublication status: Unpublished manuscript. Publication process underway.",
+      "repo": "",
+      "demo": "",
+      "url": "",
+      "cover": "",
+      "id": "83c5b869-2f4a-4158-8dd6-5c309c32f000",
+      "type": "publication",
+      "published": true,
+      "sample": false,
+      "featured": false,
+      "attachments": []
+    },
+    {
       "title": "Real-time object detection",
       "category": "Computer Vision",
       "summary": "Example of a vision research case study: document a detection pipeline, dataset and evaluation.",
