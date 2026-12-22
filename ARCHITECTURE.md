@@ -1,0 +1,2 @@
+# Public PORTFOLIO architecture
+Static HTML/CSS/JavaScript deployment. The repository root is the public export boundary. data.js exposes approved published data, assets/ and media/ expose public downloads. A separate local Studio keeps drafts in .local and generates the approved export. The current public repository has a main branch and prior commits; confirm actual Pages settings in GitHub. Never upload the entire Studio or private data. Preserve relative URLs and .nojekyll; keep docs when refreshing exports. Public Git is not a backup of private Studio records.
