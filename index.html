@@ -1,44 +1,11 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Emmanuel’s Digital Research and Engineering Hub – Portfolio, with a primary focus on computer vision and interests in autonomous systems and robotics.">
-<meta name="theme-color" content="#09141b">
-<title>Emmanuel — Digital Research and Engineering Hub – Portfolio</title>
-<link rel="icon" href="assets/brand.webp"><link rel="stylesheet" href="style.css">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('ag-theme')||'dark'}catch(e){}</script>
-<script src="data.js" defer></script><script src="app.js" defer></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar"><div class="wrap nav">
-<a class="brand header-brand" href="#home" aria-label="appleGATE — Home"><img class="header-logo" src="assets/brand.webp" alt="appleGATE"></a>
-<button id="menu" class="menu icon-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<div class="nav-end"><select id="theme" aria-label="Website appearance" title="Website appearance"><option value="dark">Original dark</option><option value="light">Original light</option><option value="crimson-noir">Crimson Noir</option></select><a class="btn small primary cv-link" hidden>CV ↗</a></div>
-</div></header>
-<main id="main">
-<section class="hero" id="home"><div class="hero-image" aria-hidden="true"><img class="hero-photo" src="assets/hero.webp" alt="" fetchpriority="high"></div><div class="wrap hero-inner">
-<div class="hero-content"><p class="eyebrow"><span class="signal"></span> COMPUTER VISION · AUTONOMOUS SYSTEMS · ROBOTICS</p><h1><span>Digital Research</span><span>and Engineering</span><em>Hub – Portfolio</em></h1><p class="intro" id="intro"></p><div class="actions"><a class="btn primary" href="#projects">Explore my projects <span>↗</span></a><a class="btn secondary" href="#research">Research interests <span>→</span></a></div></div>
-<div class="hero-note"><span class="signal"></span> Computer vision <small>Illustrative object-detection concept</small></div>
-</div></section>
-<div class="wrap focus-strip"><div class="primary-focus"><span class="focus-num">CV</span><div><strong>Computer Vision</strong><small>Current focus · Image perception</small></div></div><div><span class="focus-num">AS</span><div><strong>Autonomous Systems</strong><small>Navigation & decision-making</small></div></div><div><span class="focus-num">RB</span><div><strong>Robotics</strong><small>Intelligent physical systems</small></div></div></div>
-<section class="wrap section" id="projects"><div class="section-head"><div><p class="eyebrow">ENGINEERING IN PRACTICE</p><h2>Selected projects.</h2><p>Explore experiments, implementations and technical case studies.</p></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search projects…" aria-label="Search projects"></label></div>
-<div class="filters" id="filters" aria-label="Filter projects"></div><p id="sample-info" class="sample-info" hidden>Sample case studies — replace these examples with your own research before launch.</p><div class="projects" id="project-list"></div><p id="project-empty" class="empty" hidden>No projects match your search.</p></section>
-<section class="section research-section" id="research"><div class="wrap"><div class="section-head"><div><p class="eyebrow">AREAS OF INTEREST</p><h2>Research.</h2><p id="research-intro">Investigating how intelligent machines understand and interact with the physical world.</p></div></div><div class="focus-cards" id="research-list"></div></div></section>
-<section class="wrap section split-section" id="publications"><div class="section-head"><div><p class="eyebrow">KNOWLEDGE & DISCOVERY</p><h2>Publications.</h2><p>Papers, reports and conference contributions.</p></div></div><div id="publication-list" class="entry-list"></div></section>
-<section class="wrap section split-section" id="notes"><div class="section-head"><div><p class="eyebrow">EXPERIMENTS & INSIGHT</p><h2>Research notes.</h2><p>Technical articles and lessons from engineering investigations.</p></div></div><div id="note-list" class="entry-list"></div></section>
-<section class="about section" id="about"><div class="wrap about-grid"><div class="portrait" id="portrait" hidden></div><div><p class="eyebrow">ABOUT ME</p><h2 id="person"></h2><p class="about-role" id="role"></p><p id="bio"></p><div id="skills" class="tags"></div><a class="btn secondary cv-link" hidden>Download CV ↗</a></div></div></section>
-<section class="wrap section contact" id="contact"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let’s build something<br>meaningful.</h2><p id="contact-text">Open to research discussions, technical collaborations and engineering opportunities.</p></div><div id="contact-links" class="contact-links"></div></section>
-</main><footer><div class="wrap footer"><a class="footer-brand" href="#home"><span>Digital Research and Engineering Hub – Portfolio</span><span class="brand-lockup"><img src="assets/brand.webp" alt="appleGATE"></span></a><span id="copyright"></span><a href="#home">Back to top ↑</a></div></footer>
-<dialog id="detail"><div class="dialog-top"><button class="icon-btn" id="close-detail" aria-label="Close project details">✕</button></div><article id="detail-body"></article></dialog>
-<!-- appleGATE public analytics: managed -->
-<script>
-(function(){
- const cfg={"host":"applegate-ke.github.io","path":"/applegate-portfolio/","token":"88114d9798084262a92a8ab2e640d50c"};
- if(location.protocol!=='https:' || location.hostname.toLowerCase()!==cfg.host || !(location.pathname===cfg.path.slice(0,-1)||location.pathname.startsWith(cfg.path)))return;
- const beacon=document.createElement('script');beacon.defer=true;beacon.src='https://static.cloudflareinsights.com/beacon.min.js';beacon.setAttribute('data-cf-beacon',JSON.stringify({token:cfg.token}));document.head.appendChild(beacon);
-})();
-</script>
-<!-- /appleGATE public analytics: managed -->
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>appleGATE | Research portfolio</title><meta name="description" content="Engineering projects and research"><link rel="stylesheet" href="style.css"><script src="data.js"></script><script defer src="app.js"></script></head>
+<body id="home"><a class="skip" href="#projects">Skip to projects</a>
+<header><div class="wrap bar"><a class="logo" href="#home"><svg width="34" height="34" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true"><path d="M0 32 16 4h6L6 32zm10 0 14-24 3 5-11 19zm10 0 8-15 8 15z"/></svg>apple<b>GATE</b></a>
+<nav id="nav"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#about">About</a></nav>
+<div class="tools"><button id="theme" aria-label="Appearance" aria-expanded="false"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg></button><div hidden id="choices"><button>Dark</button><button>Light</button><button>System</button></div><a class="btn" href="#contact">Contact</a><button id="menu" aria-label="Navigation" aria-expanded="false">☰</button></div></div></header>
+<main><section class="hero"><div class="wrap"><div class="intro"><div class="label"></div><h1></h1><p></p><div class="actions"><a class="btn primary" href="#projects">Explore projects</a><a class="btn" href="#research">View research</a></div></div></div>
+<div class="scene"><canvas aria-label="Illustrative three-dimensional mountain point cloud"></canvas><button id="motion"></button></div></section>
+<section id="projects" class="wrap block"><h2>Projects<span>.</span></h2><div id="filters" class="actions"><input type="search" placeholder="Search projects" aria-label="Search projects"><select aria-label="Category"><option value="">All categories</option></select></div><div id="cards"></div></section>
+<section id="research" class="wrap block"></section><section id="about" class="wrap block split"><h2>About me<span>.</span></h2><div></div></section><section id="contact" class="wrap block"><h2>Get in touch<span>.</span></h2><p></p><div class="actions"></div></section></main><footer class="wrap bar"><span></span><a href="#home">Back to top</a></footer><template id="demo"><div class="viewer"><div class="compare"><img id="right" src="deepglobe/12.webp" alt="Model prediction"><img id="left" src="deepglobe/10.webp" alt="Satellite image"><i></i><small>Satellite</small><small id="tag">Prediction</small><input type="range" aria-label="Reveal satellite image" value="55" id="slide"></div>
+<div class="controls"><select id="tile" aria-label="Satellite tile"><option value="1">Median · 291781</option><option value="0">Worst · 711893</option><option value="2">Best · 638937</option></select><select id="layer" aria-label="Comparison layer"><option value="2">Prediction</option><option value="1">Ground truth</option><option value="3">Error map</option></select></div><p id="caption" aria-live="polite"></p></div>
+</template></body></html>
