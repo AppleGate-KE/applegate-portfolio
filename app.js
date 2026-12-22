@@ -27,9 +27,10 @@ const contacts=$('contact-links');
 if(typeof profile.email==='string'&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(profile.email)){const a=el('a','','Email '+profile.email+' ↗');a.href='mailto:'+profile.email;contacts.append(a)}
 [['GitHub','github'],['LinkedIn','linkedin'],['Google Scholar','scholar'],['ORCID','orcid'],['Personal website','website']].forEach(([label,k])=>appendLink(contacts,label+' ↗',profile[k],''));
 if(!contacts.children.length)contacts.append(el('p','empty','Contact links will be added soon.'));
+/* appleGATE Crimson Noir website selector */
 let theme;try{theme=localStorage.getItem('ag-theme')}catch{}
-function setTheme(value){document.documentElement.dataset.theme=value;try{localStorage.setItem('ag-theme',value)}catch{}$('theme').textContent=value==='dark'?'☀':'☾';$('theme').setAttribute('aria-label','Switch to '+(value==='dark'?'light':'dark')+' theme')}
-setTheme(theme==='light'?'light':'dark');$('theme').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+function setTheme(value){if(!['dark','light','crimson-noir'].includes(value))value='dark';document.documentElement.dataset.theme=value;try{localStorage.setItem('ag-theme',value)}catch{}$('theme').value=value;}
+setTheme(theme);$('theme').addEventListener('change',e=>setTheme(e.target.value));
 $('menu').addEventListener('click',()=>{const open=$('navigation').classList.toggle('open');$('menu').setAttribute('aria-expanded',String(open))});
 $('navigation').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{$('navigation').classList.remove('open');$('menu').setAttribute('aria-expanded','false')}));
 const detail=$('detail');

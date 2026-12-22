@@ -15,7 +15,7 @@
 <a class="brand header-brand" href="#home" aria-label="appleGATE — Home"><img class="header-logo" src="assets/brand.webp" alt="appleGATE"></a>
 <button id="menu" class="menu icon-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 <nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<div class="nav-end"><button id="theme" class="icon-btn" aria-label="Switch to light theme" title="Switch theme">☀</button><a class="btn small primary cv-link" hidden>CV ↗</a></div>
+<div class="nav-end"><select id="theme" aria-label="Website appearance" title="Website appearance"><option value="dark">Original dark</option><option value="light">Original light</option><option value="crimson-noir">Crimson Noir</option></select><a class="btn small primary cv-link" hidden>CV ↗</a></div>
 </div></header>
 <main id="main">
 <section class="hero" id="home"><div class="hero-image" aria-hidden="true"><img class="hero-photo" src="assets/hero.webp" alt="" fetchpriority="high"></div><div class="wrap hero-inner">
@@ -32,4 +32,13 @@
 <section class="wrap section contact" id="contact"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let’s build something<br>meaningful.</h2><p id="contact-text">Open to research discussions, technical collaborations and engineering opportunities.</p></div><div id="contact-links" class="contact-links"></div></section>
 </main><footer><div class="wrap footer"><a class="footer-brand" href="#home"><span>Digital Research and Engineering Hub – Portfolio</span><span class="brand-lockup"><img src="assets/brand.webp" alt="appleGATE"></span></a><span id="copyright"></span><a href="#home">Back to top ↑</a></div></footer>
 <dialog id="detail"><div class="dialog-top"><button class="icon-btn" id="close-detail" aria-label="Close project details">✕</button></div><article id="detail-body"></article></dialog>
+<!-- appleGATE public analytics: managed -->
+<script>
+(function(){
+ const cfg={"host":"applegate-ke.github.io","path":"/applegate-portfolio/","token":"88114d9798084262a92a8ab2e640d50c"};
+ if(location.protocol!=='https:' || location.hostname.toLowerCase()!==cfg.host || !(location.pathname===cfg.path.slice(0,-1)||location.pathname.startsWith(cfg.path)))return;
+ const beacon=document.createElement('script');beacon.defer=true;beacon.src='https://static.cloudflareinsights.com/beacon.min.js';beacon.setAttribute('data-cf-beacon',JSON.stringify({token:cfg.token}));document.head.appendChild(beacon);
+})();
+</script>
+<!-- /appleGATE public analytics: managed -->
 </body></html>

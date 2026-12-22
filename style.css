@@ -51,3 +51,27 @@
 #detail-body .figure-caption-text{flex:1;min-width:0;overflow-wrap:anywhere}
 #detail-body .figure-original{color:var(--accent);font-weight:650;white-space:nowrap}
 @media(max-width:600px){#detail-body .research-caption{padding:10px}.figure-original{font-size:12px}}
+
+/* appleGATE Crimson Noir v1 — public PORTFOLIO */
+#theme{max-width:155px;width:auto;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px;cursor:pointer;min-height:36px}
+@media screen {
+:root[data-theme="crimson-noir"]{color-scheme:dark;--bg:#100e12;--panel:#1b171e;--panel2:#29212b;--text:#f9eff5;--muted:#c5b0bd;--line:#49333f;--accent:#ff7788;--accent-dark:#442231;--green:#8ddfa4;--shadow:0 18px 60px #0005;--hero:#281621}
+:root[data-theme="crimson-noir"] body{background:radial-gradient(ellipse at 96% 0%,#752e4828,transparent 45%),var(--bg)}
+:root[data-theme="crimson-noir"] .hero{background:#24141e}
+:root[data-theme="crimson-noir"] .hero-image{background-color:#22131d;background-blend-mode:luminosity;opacity:.65}
+:root[data-theme="crimson-noir"] .hero::after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 96% 5%,#b43f6552,transparent 53%),linear-gradient(96deg,#1a111a 3%,#25141ff0 33%,#59243830 79%);pointer-events:none}
+:root[data-theme="crimson-noir"] .hero .eyebrow,:root[data-theme="crimson-noir"] .hero h1 em{color:#ff97a5}
+:root[data-theme="crimson-noir"] .hero .secondary{background:#3d2330b0;border-color:#9c5367;color:#ffe9ef}
+:root[data-theme="crimson-noir"] .btn.primary{background:#f27b8d;color:#280c16;border-color:transparent}
+:root[data-theme="crimson-noir"] .logo-icon img,:root[data-theme="crimson-noir"] .brand img{filter:brightness(1.5);background:transparent}
+}
+@media(max-width:650px){#theme{max-width:112px;min-width:0;padding:6px;font-size:11px}}
+@media screen {
+:root[data-theme="crimson-noir"] .nav .header-brand,:root[data-theme="crimson-noir"] .brand-lockup{background:transparent;border-color:transparent}
+:root[data-theme="crimson-noir"] .header-brand img,:root[data-theme="crimson-noir"] .brand-lockup img{filter:brightness(1.5);background:transparent}
+:root[data-theme="crimson-noir"] .hero-image::after{background:linear-gradient(90deg,#1b101af5,#2b1326b0 43%,#68213722 78%)}
+:root[data-theme="crimson-noir"] .project-image.placeholder{background:linear-gradient(137deg,#2b1626,#54233b);color:#f0b1c4}
+:root[data-theme="crimson-noir"] .project-image.placeholder::before{background-image:linear-gradient(#feb4ca12 1px,transparent 1px),linear-gradient(90deg,#feb4ca12 1px,transparent 1px)}
+:root[data-theme="crimson-noir"] .project-image.placeholder .diagram{border-color:#f18cac70;box-shadow:0 0 0 18px #f18cac13,0 0 0 34px #f18cac09}
+}
+
